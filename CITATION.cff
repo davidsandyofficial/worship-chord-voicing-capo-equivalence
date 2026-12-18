@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Worship Chord Voicing & Capo Equivalence Dataset"
+version: 1.0.0
+date-released: 2026-12-17
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Sandy
+    given-names: David
+    affiliation: "Sandy Music Lab"
+    website: "https://sandymusiclab.com/"
+url: "https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/"
+repository-code: "https://github.com/davidsandyofficial/worship-chord-voicing-capo-equivalence"
+keywords:
+  - guitar capo
+  - capo chart
+  - chord shapes
+  - transposition
+  - worship guitar
+abstract: "Sounding chord for each of 7 common open guitar chord shapes (C, D, E, G, A, Am, Em) at capo frets 0-11, 84 rows, with chord tones and the easiest capo options per song key as published on the Sandy Music Lab guitar capo chart."
+preferred-citation:
+  type: data
+  title: "Worship Chord Voicing & Capo Equivalence Dataset"
+  authors:
+    - family-names: Sandy
+      given-names: David
+      affiliation: "Sandy Music Lab"
+  year: 2026
+  version: 1.0.0
+  publisher:
+    name: "Sandy Music Lab"
+  url: "https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/"

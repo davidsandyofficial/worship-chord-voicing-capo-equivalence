@@ -1,0 +1,37 @@
+sounding_key,sounding_pitch_class,option_rank,shape,capo_fret,option_as_published
+C,0,1,C,0,open C shapes
+C,0,2,A,3,"A shapes, capo 3"
+C,0,3,G,5,"G shapes, capo 5"
+C#/Db,1,1,C,1,"C shapes, capo 1"
+C#/Db,1,2,A,4,"A shapes, capo 4"
+C#/Db,1,3,G,6,"G shapes, capo 6"
+D,2,1,D,0,open D shapes
+D,2,2,C,2,"C shapes, capo 2"
+D,2,3,A,5,"A shapes, capo 5"
+Eb,3,1,D,1,"D shapes, capo 1"
+Eb,3,2,C,3,"C shapes, capo 3"
+Eb,3,3,A,6,"A shapes, capo 6"
+E,4,1,E,0,open E shapes
+E,4,2,D,2,"D shapes, capo 2"
+E,4,3,C,4,"C shapes, capo 4"
+F,5,1,E,1,"E shapes, capo 1"
+F,5,2,D,3,"D shapes, capo 3"
+F,5,3,C,5,"C shapes, capo 5"
+F#/Gb,6,1,E,2,"E shapes, capo 2"
+F#/Gb,6,2,D,4,"D shapes, capo 4"
+F#/Gb,6,3,C,6,"C shapes, capo 6"
+G,7,1,G,0,open G shapes
+G,7,2,E,3,"E shapes, capo 3"
+G,7,3,D,5,"D shapes, capo 5"
+Ab,8,1,G,1,"G shapes, capo 1"
+Ab,8,2,E,4,"E shapes, capo 4"
+Ab,8,3,D,6,"D shapes, capo 6"
+A,9,1,A,0,open A shapes
+A,9,2,G,2,"G shapes, capo 2"
+A,9,3,E,5,"E shapes, capo 5"
+Bb,10,1,A,1,"A shapes, capo 1"
+Bb,10,2,G,3,"G shapes, capo 3"
+Bb,10,3,E,6,"E shapes, capo 6"
+B,11,1,A,2,"A shapes, capo 2"
+B,11,2,G,4,"G shapes, capo 4"
+B,11,3,E,7,"E shapes, capo 7"

@@ -1,0 +1,186 @@
+{
+  "profile": "tabular-data-package",
+  "name": "worship-chord-voicing-capo-equivalence",
+  "title": "Worship Chord Voicing & Capo Equivalence Dataset (Version 1.0.0)",
+  "version": "1.0.0",
+  "description": "Sounding chord for 7 common open guitar chord shapes at capo frets 0-11, 84 rows, plus easiest capo options per song key.",
+  "homepage": "https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sandy Music Lab: Guitar Capo Chart",
+      "path": "https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/"
+    },
+    {
+      "title": "Sandy Music Lab: Best Key for Congregational Singing",
+      "path": "https://sandymusiclab.com/best-key-for-congregational-singing/"
+    },
+    {
+      "title": "Sandy Music Lab: Hymns on Guitar",
+      "path": "https://sandymusiclab.com/hymns-on-guitar/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "David Sandy (Sandy Music Lab)",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:0c50b1c5e9799f75607f469901c0b75d1df789d7a22578b23b5dc529bb3a24de",
+      "bytes": 2922,
+      "description": "Equivalence table",
+      "schema": {
+        "fields": [
+          {
+            "name": "shape",
+            "type": "string",
+            "description": "Open chord shape played: C, D, E, G, A (major) or Am, Em (minor), the 7 shapes on the Sandy Music Lab capo chart",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "C",
+                "D",
+                "E",
+                "G",
+                "A",
+                "Am",
+                "Em"
+              ]
+            }
+          },
+          {
+            "name": "shape_quality",
+            "type": "string",
+            "description": "major or minor",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "capo_fret",
+            "type": "integer",
+            "description": "Capo fret, 0 (no capo) to 11",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 11
+            }
+          },
+          {
+            "name": "sounding_chord",
+            "type": "string",
+            "description": "Chord that sounds: the shape moved up by the capo fret, spelled as on the Sandy Music Lab capo chart (C#, Eb, F#, Ab, Bb)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sounding_pitch_class",
+            "type": "integer",
+            "description": "Pitch class of the sounding root, 0 = C to 11 = B",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 11
+            }
+          },
+          {
+            "name": "chord_tones",
+            "type": "string",
+            "description": "The three chord tones of the sounding chord, hyphen-separated, spelled with correct letter names (e.g. E-G#-B)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "semitones_above_shape",
+            "type": "integer",
+            "description": "Semitones the sounding chord is above the open shape; equals capo_fret",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "on_published_capo_chart",
+            "type": "string",
+            "description": "yes if capo_fret is 0-7 (printed on the Sandy Music Lab capo chart), no for frets 8-11 (same rule extended)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "listed_as_easiest_option",
+            "type": "string",
+            "description": "Major shapes only: yes or no (no = not listed); yes if the capo chart's 'Capo chart by song key' table lists this shape and fret as one of the easiest options for the sounding key; blank for minor shapes"
+          },
+          {
+            "name": "easiest_option_rank",
+            "type": "integer",
+            "description": "Major shapes only: 1-3, the order the option is listed in that table; blank otherwise"
+          }
+        ],
+        "primaryKey": [
+          "shape",
+          "capo_fret"
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "song_key_capo_options",
+      "path": "song_key_capo_options.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:29bf4f3b82a8c4054197edbb0033667dd941a4afec5f0682ede86b08ec3bbf82",
+      "bytes": 1140,
+      "description": "Easiest capo options per song key, as published",
+      "schema": {
+        "fields": [
+          {
+            "name": "sounding_key",
+            "type": "string"
+          },
+          {
+            "name": "sounding_pitch_class",
+            "type": "integer"
+          },
+          {
+            "name": "option_rank",
+            "type": "integer"
+          },
+          {
+            "name": "shape",
+            "type": "string"
+          },
+          {
+            "name": "capo_fret",
+            "type": "integer"
+          },
+          {
+            "name": "option_as_published",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "sounding_pitch_class",
+          "option_rank"
+        ]
+      }
+    }
+  ]
+}

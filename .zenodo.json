@@ -1,0 +1,43 @@
+{
+  "title": "Worship Chord Voicing & Capo Equivalence Dataset (Version 1.0.0)",
+  "upload_type": "dataset",
+  "description": "<p>Sounding chord for each of 7 common open guitar chord shapes (C, D, E, G, A, Am, Em) at capo frets 0 to 11: 84 rows, one per shape and fret, with the sounding chord, its three chord tones, and whether the Sandy Music Lab capo chart lists that shape and fret among the easiest ways to play the sounding key. A companion table (song_key_capo_options.csv, 36 rows) lists the easiest capo options for each of the 12 song keys.</p><p>Frets 0-7 follow the capo chart on the Sandy Music Lab guitar capo page; frets 8-11 extend the same rule (a capo on fret N raises the shape by N semitones) and are marked.</p><p>Guitar capo chart: <a href='https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/'>https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/</a>. All free Sandy Music Lab browser tools: <a href='https://sandymusiclab.com/tools/'>https://sandymusiclab.com/tools/</a>.</p>",
+  "creators": [
+    {
+      "name": "Sandy, David",
+      "affiliation": "Sandy Music Lab"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "keywords": [
+    "guitar capo",
+    "capo chart",
+    "chord shapes",
+    "transposition",
+    "worship guitar",
+    "music",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sandymusiclab.com/best-key-for-congregational-singing/",
+      "relation": "isCitedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sandymusiclab.com/hymns-on-guitar/",
+      "relation": "isCitedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Credit line: \"Capo data: Sandy Music Lab (https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/), CC BY 4.0\".",
+  "language": "eng"
+}
