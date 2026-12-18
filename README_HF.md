@@ -23,6 +23,8 @@ configs:
         path: song_key_capo_options.csv
 ---
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363727.svg)](https://doi.org/10.5281/zenodo.25363727)
+
 # Worship Chord Voicing & Capo Equivalence Dataset (v1.0.0)
 
 Load with: `load_dataset("davidsandyofficial/worship-chord-voicing-capo-equivalence")`
@@ -44,7 +46,9 @@ A capo on fret N raises every open shape by N semitones. For each of the 7 shape
 - "Voicing" here means the open chord shape family (C, D, E, G, A, Am, Em shapes). The dataset does not list individual fingerings or partial-capo voicings.
 
 ## Where this dataset is published
-- GitHub (this repository): https://github.com/davidsandyofficial/worship-chord-voicing-capo-equivalence
+- Zenodo (DOI 10.5281/zenodo.25363727): https://zenodo.org/records/25363727
+- Hugging Face: https://huggingface.co/datasets/davidsandyofficial/worship-chord-voicing-capo-equivalence
+- GitHub: https://github.com/davidsandyofficial/worship-chord-voicing-capo-equivalence
 - Source page: https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/
 
 ## Files

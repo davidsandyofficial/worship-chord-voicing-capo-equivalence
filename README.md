@@ -1,5 +1,7 @@
 # Worship Chord Voicing & Capo Equivalence Dataset (v1.0.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363727.svg)](https://doi.org/10.5281/zenodo.25363727)
+
 Which chord sounds when you play a common open chord shape with a capo: **7 open shapes** (C, D, E, G, A, Am, Em) at **capo frets 0 to 11**, **84 rows**, one per shape and fret, with the sounding chord, its three chord tones, and whether the Sandy Music Lab capo chart lists that combination as one of the easiest ways to play the sounding key. A companion table, `song_key_capo_options.csv` (36 rows), lists the easiest capo options for each of the 12 song keys exactly as published.
 
 - Guitar capo chart and capo calculator: https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/
@@ -17,6 +19,8 @@ A capo on fret N raises every open shape by N semitones. For each of the 7 shape
 - "Voicing" here means the open chord shape family (C, D, E, G, A, Am, Em shapes). The dataset does not list individual fingerings or partial-capo voicings.
 
 ## Where this dataset is published
+- Zenodo (DOI 10.5281/zenodo.25363727): https://zenodo.org/records/25363727
+- Hugging Face: https://huggingface.co/datasets/davidsandyofficial/worship-chord-voicing-capo-equivalence
 - GitHub (this repository): https://github.com/davidsandyofficial/worship-chord-voicing-capo-equivalence
 - Source page: https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/
 

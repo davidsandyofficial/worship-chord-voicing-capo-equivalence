@@ -5,6 +5,7 @@ version: 1.0.0
 date-released: 2026-12-17
 license: CC-BY-4.0
 type: dataset
+doi: "10.5281/zenodo.25363727"
 authors:
   - family-names: Sandy
     given-names: David
@@ -12,6 +13,19 @@ authors:
     website: "https://sandymusiclab.com/"
 url: "https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/"
 repository-code: "https://github.com/davidsandyofficial/worship-chord-voicing-capo-equivalence"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25363727"
+    description: "Zenodo DOI for version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25363726"
+    description: "Zenodo DOI for all versions"
+  - type: url
+    value: "https://zenodo.org/records/25363727"
+    description: "Zenodo record"
+  - type: url
+    value: "https://huggingface.co/datasets/davidsandyofficial/worship-chord-voicing-capo-equivalence"
+    description: "Hugging Face dataset"
 keywords:
   - guitar capo
   - capo chart
