@@ -1,5 +1,11 @@
 # Worship Chord Voicing & Capo Equivalence Dataset (v1.0.0)
 
+**[▶ Explore the live data: https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/](https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/)**
+
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-explore%20live-brightgreen)](https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/)
+
+Part of [Sandy Music Lab](https://sandymusiclab.com/).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363727.svg)](https://doi.org/10.5281/zenodo.25363727)
 
 Which chord sounds when you play a common open chord shape with a capo: **7 open shapes** (C, D, E, G, A, Am, Em) at **capo frets 0 to 11**, **84 rows**, one per shape and fret, with the sounding chord, its three chord tones, and whether the Sandy Music Lab capo chart lists that combination as one of the easiest ways to play the sounding key. A companion table, `song_key_capo_options.csv` (36 rows), lists the easiest capo options for each of the 12 song keys exactly as published.
@@ -55,3 +61,11 @@ Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecomm
 
 ## How to cite
 Sandy, D. (2026). *Worship Chord Voicing & Capo Equivalence Dataset* (Version 1.0.0) [Data set]. Sandy Music Lab. https://sandymusiclab.com/guitar-capo-guitar-chords-capo-calculator-best-guitar-capos/
+
+## More open datasets by Sandy Music Lab
+
+- [Guitar String Tension & Gauge Reference](https://github.com/davidsandyofficial/guitar-string-tension-reference): [live data](https://sandymusiclab.com/guitar-string-tension-calculator/)
+- [Guitar Effects Pedal Power Draw](https://github.com/davidsandyofficial/guitar-effects-pedal-power-draw): [live data](https://sandymusiclab.com/pedal-power-draw-database/)
+- [Worship Song Tempo Dataset](https://github.com/davidsandyofficial/worship-song-tempo-dataset): [live data](https://sandymusiclab.com/worship-song-tempo-study/)
+
+More free guitar and music tools are on [Sandy Music Lab](https://sandymusiclab.com/).
